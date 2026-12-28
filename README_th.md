@@ -1,4 +1,4 @@
-# PikPak คลาวด์ไดรฟ์ (2026): พื้นที่ส่วนตัว 10TB และระบบโหลดไฟล์ลงคลาวด์ความเร็วสูง
+# PikPak คลาวด์ไดรฟ์ (2027): พื้นที่ส่วนตัว 10TB และระบบโหลดไฟล์ลงคลาวด์ความเร็วสูง
 
 🌐 **เลือกภาษา:** [English](README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [한국어](README_ko.md) | [日本語](README_ja.md) | **ภาษาไทย** | [Bahasa Melayu](README_ms.md) | [Bahasa Indonesia](README_id.md)
 
