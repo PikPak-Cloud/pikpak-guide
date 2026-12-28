@@ -1,32 +1,83 @@
-# PikPak Cloud Drive (2027): Penyimpanan Cloud 10TB & Pengunduh Offline Cepat
+# Panduan PikPak (2027) | Cloud Storage 10TB, download offline, harga Premium dan kode undangan
 
-🌐 **Pilih Bahasa:** [English](README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [한국어](README_ko.md) | [日本語](README_ja.md) | [ภาษาไทย](README_th.md) | [Bahasa Melayu](README_ms.md) | **Bahasa Indonesia**
+🌐 **Language:** [English](README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [ภาษาไทย](README_th.md) | [Bahasa Melayu](README_ms.md) | **Bahasa Indonesia** | [Español](README_es.md) | [Português](README_pt.md) | [Русский](README_ru.md) | [Українська](README_uk.md)
+
+PikPak menggabungkan penyimpanan cloud pribadi, download melalui server cloud, serta streaming video. Akun gratis menyediakan **6 GB** penyimpanan dasar, sedangkan Premium menyediakan **10 TB**.
+
+**[Daftar gratis · 6GB](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) | [Harga Premium · 10TB](https://mypikpak.com/drive/payment?invitation-code=87850495) | [Versi web](https://mypikpak.com?invitation-code=87850495)**
+
+[![Daftar gratis](https://img.shields.io/badge/Daftar%20gratis-6GB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Harga Premium](https://img.shields.io/badge/Harga%20Premium-10TB-087F5B?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
+
+<!-- WINTER_CAMPAIGN_START -->
+## ❄️ Surat terima kasih musim dingin PikPak (A Winter Letter of Thanks) | Diskon 30% akhir tahun 2026–2027
+
+> Periode program: 23 Desember 2026 hingga 6 Januari 2027. Penawaran khusus bagi pengguna baru yang memenuhi syarat.
+
+| Paket | Penawaran pengguna baru |
+|---|---|
+| Premium bulanan | **Diskon 30% untuk 3 bulan pertama** |
+| Premium tahunan | **Diskon 30% untuk pembelian tahunan pertama** |
+
+1. [Daftar akun gratis](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) atau [daftar melalui web](https://mypikpak.com?invitation-code=87850495).
+2. Masuk ke PikPak, buka halaman program A Winter Letter of Thanks, lalu periksa penawaran yang tersedia untuk akun Anda.
+3. Pilih paket bulanan atau tahunan; periksa harga diskon, harga perpanjangan dan ketentuan sebelum membayar.
+
+**[Lihat paket dan harga Premium](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [Pengumuman resmi program](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+
+Penawaran bergantung pada kelayakan akun, wilayah, dan metode pembayaran. Harga serta ketentuan akhir mengikuti tampilan pada halaman pembayaran.
+<!-- WINTER_CAMPAIGN_END -->
+
+## Fitur utama PikPak
+
+- **Download offline di cloud:** Tambahkan magnet link, file torrent atau URL yang didukung. Server cloud memproses tugas; waktu penyelesaian bergantung pada sumber file dan sumber daya yang tersedia.
+- **Simpan file Telegram:** Gunakan bot resmi PikPak untuk menyimpan file dan tautan yang didukung.
+- **Streaming video:** Putar video yang kompatibel tanpa mengunduh seluruh file ke perangkat. Kualitas bergantung pada paket, wilayah, dan format file.
+- **Penyimpanan 10TB:** Kelola file pribadi, cadangan, dan koleksi media dalam satu tempat.
+- **Akses lintas perangkat:** Gunakan aplikasi seluler, komputer dan versi web yang didukung.
+
+## Perbandingan akun gratis dan Premium
+
+| Fitur | Akun gratis | Premium |
+|---|---|---|
+| Penyimpanan dasar | 6 GB | 10 TB |
+| Download cloud | 3 kali per hari | Jumlah tugas tidak terbatas; kuota transfer berlaku |
+| Tugas paralel | 1 | Hingga 5 |
+| Kualitas video | Hingga 720p | Kualitas asli jika didukung |
+| Mulai | [Daftar gratis](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) | [Lihat harga](https://mypikpak.com/drive/payment?invitation-code=87850495) |
+
+Lihat [perbandingan fitur resmi](https://mypikpak.com/drive/app-extension/premium-features/) untuk kuota transfer dan perbedaan antara Global Premium dan Regional Premium.
+
+## Cara daftar PikPak dan menggunakan kode undangan
+
+**Kode undangan: `87850495`**
+
+1. [Unduh aplikasi dan daftar](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) atau [daftar di web](https://mypikpak.com?invitation-code=87850495).
+2. Masuk ke akun baru Anda.
+3. Jika undangan tidak terhubung otomatis, masukkan kode di aplikasi dalam **12 jam setelah pendaftaran**. Pengguna iPhone dan iPad perlu memasukkan kode secara manual setelah instalasi.
+4. Periksa manfaat yang tersedia di akun. Kode undangan tidak menjamin Premium gratis atau diskon.
+
+## Cara menggunakan download offline
+
+1. Masuk ke PikPak.
+2. Buka fitur download cloud atau tambahkan tugas baru.
+3. Tempel URL atau magnet link yang didukung, atau tambahkan file torrent.
+4. Setelah selesai, lihat, putar atau unduh file sesuai paket Anda.
+
+Hanya unduh, simpan, dan bagikan file yang Anda miliki atau telah mendapat izin untuk digunakan.
+
+## Pertanyaan umum (FAQ)
+
+- **Apakah PikPak gratis?** Ya, akun gratis menyediakan 6 GB dan jumlah tugas download terbatas.
+- **Bagaimana mendapatkan 10TB?** [Berlangganan Premium](https://mypikpak.com/drive/payment?invitation-code=87850495) untuk mendapatkan penyimpanan dasar standar 10 TB.
+- **Apakah kode undangan pasti memberi Premium gratis?** Tidak. Hadiah bergantung pada kuota khusus pengundang dan ketentuan platform.
+- **Apakah kode undangan sama dengan kode promo?** Tidak. Kode undangan mengaitkan akun dengan pengundang; diskon dan kode penukaran punya ketentuan sendiri.
+- **Bisakah digunakan tanpa aplikasi?** Ya, melalui fitur yang didukung di [PikPak Web](https://mypikpak.com?invitation-code=87850495).
+
+## Tautan penting
+
+[Situs web](https://mypikpak.com?invitation-code=87850495) · [Aplikasi dan pendaftaran](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) · [Harga Premium](https://mypikpak.com/drive/payment?invitation-code=87850495) · [Aturan undangan resmi](https://mypikpak.com/en-US/help-center/referral_program/how/invitation_code) · [FAQ resmi](https://mypikpak.com/en-US/faq)
 
 ---
 
-Bosan dengan unduhan torrent yang lambat, memori HP cepat penuh, dan cloud drive yang lemot? **PikPak** menggabungkan **penyimpanan cloud pribadi 10TB** dengan **mesin unduh offline berbasis server**, memungkinkan Anda menyimpan dan menonton file media berukuran besar dengan lancar di semua perangkat.
-
-## Mengapa Banyak Pengguna Beralih ke PikPak?
-
-* **Unduh Offline Cloud Instan:** Cukup tempel link magnet, file torrent, atau URL langsung. PikPak akan mengambil file tersebut langsung ke server cloud berkecepatan tinggi dalam hitungan detik—tanpa membebani kuota internet maupun baterai HP Anda.
-* **Simpan Sekali Klik via Bot Telegram:** Terintegrasi penuh dengan Telegram. Cukup teruskan (Forward) video atau link ke Bot Resmi PikPak untuk langsung menyimpannya ke cloud Anda.
-* **Streaming Video 4K/HD Tanpa Buffering:** Tonton video langsung di dalam aplikasi atau browser web tanpa harus mengunduhnya ke perangkat terlebih dahulu. Mendukung subtitle eksternal dan pengaturan kecepatan pemutaran.
-* **Kapasitas Penyimpanan Raksasa 10TB:** Upgrade ke VIP untuk mendapatkan ruang **10TB**—sangat lega untuk menyimpan koleksi film, serial, dan cadangan file penting Anda.
-
-## Perbandingan Akun Gratis vs. Premium VIP
-
-| Fitur Utama | Akun Gratis (Free) | Premium VIP |
-| :--- | :--- | :--- |
-| **Kapasitas Penyimpanan** | 6 GB Dasar | **10 TB** Penyimpanan Ekstra Luas |
-| **Unduhan Cloud Offline** | Antrean Standar | **Tanpa Batas & Prioritas Kecepatan Tinggi** |
-| **Streaming Video Online** | Kualitas Standar | **Kualitas Asli / 4K Lancar** |
-| **Mulai Sekarang** | [Daftar Gratis](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) | [Klaim Promo VIP](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) |
-
-## 🎁 Klaim Bonus Pengguna Baru Anda
-
-Pengguna baru yang mendaftar melalui tautan undangan berkesempatan mendapatkan bonus awal (termasuk penyimpanan cloud gratis dasar serta peluang uji coba gratis/diskon VIP khusus pengguna baru):
-
-1. **Link Pendaftaran Langsung:** 👉 **[Klik di sini untuk mendaftar & klaim bonus Anda](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)**
-2. **Input Kode Undangan Manual:** Jika sudah mengunduh aplikasi, buka Profil -> *Masukkan Kode Undangan* dalam waktu 12 jam setelah mendaftar dan masukkan kode:
-   ```text
-   87850495
+**Pengungkapan afiliasi:** Panduan ini adalah proyek independen, bukan repositori resmi PikPak. Beberapa tautan memuat kode undangan `87850495`; penulis dapat memperoleh komisi dari pembelian yang memenuhi syarat. Harga, promo, dan fitur ditentukan oleh PikPak.
