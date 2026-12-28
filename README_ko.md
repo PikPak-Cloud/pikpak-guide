@@ -1,4 +1,4 @@
-# PikPak 클라우드 드라이브 (2026): 10TB 초고속 클라우드 & 오프라인 다운로더
+# PikPak 클라우드 드라이브 (2027): 10TB 초고속 클라우드 & 오프라인 다운로더
 
 🌐 **언어 선택:** [English](README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | **한국어** | [日本語](README_ja.md) | [ภาษาไทย](README_th.md) | [Bahasa Melayu](README_ms.md) | [Bahasa Indonesia](README_id.md)
 
