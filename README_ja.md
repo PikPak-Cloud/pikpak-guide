@@ -1,4 +1,4 @@
-# PikPak クラウドドライブ (2026)：10TB 超大容量＆高速オフラインダウンローダー
+# PikPak クラウドドライブ (2027)：10TB 超大容量＆高速オフラインダウンローダー
 
 🌐 **言語選択:** [English](README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [한국어](README_ko.md) | **日本語** | [ภาษาไทย](README_th.md) | [Bahasa Melayu](README_ms.md) | [Bahasa Indonesia](README_id.md)
 
