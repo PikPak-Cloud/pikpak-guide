@@ -19,11 +19,14 @@ PikPak はクラウドストレージ、クラウドダウンロード、オン�
 | 月額 Premium | **最初の3か月間 30% OFF** |
 | 年額 Premium | **初回購入 30% OFF** |
 
-1. [無料アカウントを作成](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) または [Web で登録](https://mypikpak.com?invitation-code=87850495) します。
-2. ログインし、PikPak の「A Winter Letter of Thanks」イベントページで対象オファーを確認します。
-3. 月額・年額プランを選び、割引額と更新料金、契約条件を確認して購入します。
+[![無料登録・冬の特典を確認](https://img.shields.io/badge/%E7%84%A1%E6%96%99%E7%99%BB%E9%8C%B2%E3%83%BB%E5%86%AC%E3%81%AE%E7%89%B9%E5%85%B8%E3%82%92%E7%A2%BA%E8%AA%8D-30%25%20OFF-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Premium 料金を確認](https://img.shields.io/badge/Premium%20%E6%96%99%E9%87%91%E3%82%92%E7%A2%BA%E8%AA%8D-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[Premium プランと料金を確認](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [公式イベント告知](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**招待コード:** `87850495`
+
+1. [無料アカウントを作成](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) または [Web で登録](https://mypikpak.com?invitation-code=87850495) します。
+2. [ログイン](https://mypikpak.com?invitation-code=87850495)し、PikPak の「A Winter Letter of Thanks」イベントページで対象オファーを確認します。
+3. 月額・年額プランを選び、割引額と更新料金、契約条件を確認して購入します。
 
 適用条件、地域、支払方法によりオファーは異なります。最終的にはアカウントと購入画面の表示をご確認ください。
 <!-- WINTER_CAMPAIGN_END -->

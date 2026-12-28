@@ -19,11 +19,14 @@ PikPak объединяет личное облачное хранилище, з
 | Premium на месяц | **Скидка 30% на первые 3 месяца** |
 | Premium на год | **Скидка 30% на первую покупку годового тарифа** |
 
-1. [Создайте бесплатный аккаунт](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) или [зарегистрируйтесь в веб-версии](https://mypikpak.com?invitation-code=87850495).
-2. Войдите в PikPak, откройте страницу A Winter Letter of Thanks и проверьте доступные для аккаунта предложения.
-3. Выберите месячный или годовой тариф. Перед оплатой проверьте цену со скидкой, стоимость продления и условия подписки.
+[![Регистрация для зимних предложений](https://img.shields.io/badge/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D1%85%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9-%D0%A1%D0%BA%D0%B8%D0%B4%D0%BA%D0%B0%2030%25-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Посмотреть цены Premium](https://img.shields.io/badge/%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D1%86%D0%B5%D0%BD%D1%8B%20Premium-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[Посмотреть тарифы и цены Premium](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [Официальное объявление](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**Код приглашения:** `87850495`
+
+1. [Создайте бесплатный аккаунт](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) или [зарегистрируйтесь в веб-версии](https://mypikpak.com?invitation-code=87850495).
+2. [Войдите в PikPak](https://mypikpak.com?invitation-code=87850495), откройте страницу A Winter Letter of Thanks и проверьте доступные для аккаунта предложения.
+3. Выберите месячный или годовой тариф. Перед оплатой проверьте цену со скидкой, стоимость продления и условия подписки.
 
 Доступность предложения зависит от аккаунта, региона и способа оплаты. Ориентируйтесь на условия и итоговую цену, указанные в вашем аккаунте при покупке.
 <!-- WINTER_CAMPAIGN_END -->

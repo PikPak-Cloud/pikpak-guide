@@ -19,16 +19,18 @@ PikPak combines private cloud storage, cloud-based offline downloads and online 
 | Monthly membership | **30% off the first 3 months** |
 | Annual membership | **30% off the first annual purchase** |
 
+[![Register free for winter offers](https://img.shields.io/badge/Register%20free%20for%20winter%20offers-30%25%20OFF-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Check Premium prices](https://img.shields.io/badge/Check%20Premium%20prices-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
+
+**Invitation code:** `87850495`
+
 **How to claim your offer:**
 
 1. [Create a free PikPak account](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) or [sign up on the web](https://mypikpak.com?invitation-code=87850495).
-2. Sign in to PikPak, open the Winter Letter of Thanks event in the app or web interface, and check your offer.
+2. [Sign in to PikPak](https://mypikpak.com?invitation-code=87850495), open the Winter Letter of Thanks event in the app or web interface, and check your offer.
 3. Select an eligible monthly or annual plan and confirm the discounted price before paying.
 
-[![Check Winter Offers](https://img.shields.io/badge/Check%20Winter%20Offers-30%25%20OFF-B91C1C?style=for-the-badge)](https://mypikpak.com?invitation-code=87850495)
-[![View Premium Plans](https://img.shields.io/badge/View%20Premium%20Plans-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
-
-*The discount is subject to account eligibility, region, payment method and the offer shown at checkout. Check renewal pricing and subscription terms before purchase. [Official campaign announcement](https://pikpakdrive.com/en-US/blog/a-winter-letter-of-thanks-2026).*
+*The discount is subject to account eligibility, region, payment method and the offer shown at checkout. Check renewal pricing and subscription terms before purchase.*
 <!-- WINTER_CAMPAIGN_END -->
 
 ## What is PikPak?

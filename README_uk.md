@@ -19,11 +19,14 @@ PikPak поєднує приватне хмарне сховище, завант
 | Premium на місяць | **Знижка 30% протягом перших 3 місяців** |
 | Premium на рік | **Знижка 30% на першу купівлю річного тарифу** |
 
-1. [Створіть безплатний обліковий запис](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) або [зареєструйтеся у вебверсії](https://mypikpak.com?invitation-code=87850495).
-2. Увійдіть у PikPak, відкрийте сторінку A Winter Letter of Thanks і перевірте доступні для вашого акаунта пропозиції.
-3. Виберіть місячний або річний тариф, перевірте ціну зі знижкою, вартість поновлення та умови перед оплатою.
+[![Реєстрація для зимових пропозицій](https://img.shields.io/badge/%D0%A0%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%B7%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%85%20%D0%BF%D1%80%D0%BE%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D0%B9-%D0%97%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0%2030%25-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Переглянути ціни Premium](https://img.shields.io/badge/%D0%9F%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%BD%D1%83%D1%82%D0%B8%20%D1%86%D1%96%D0%BD%D0%B8%20Premium-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[Переглянути тарифи й ціни Premium](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [Офіційне оголошення](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**Код запрошення:** `87850495`
+
+1. [Створіть безплатний обліковий запис](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) або [зареєструйтеся у вебверсії](https://mypikpak.com?invitation-code=87850495).
+2. [Увійдіть у PikPak](https://mypikpak.com?invitation-code=87850495), відкрийте сторінку A Winter Letter of Thanks і перевірте доступні для вашого акаунта пропозиції.
+3. Виберіть місячний або річний тариф, перевірте ціну зі знижкою, вартість поновлення та умови перед оплатою.
 
 Доступність пропозиції залежить від умов для облікового запису, регіону та способу оплати. Перевіряйте умови й остаточну ціну в обліковому записі та на сторінці оплати.
 <!-- WINTER_CAMPAIGN_END -->

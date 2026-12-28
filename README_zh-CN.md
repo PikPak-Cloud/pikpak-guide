@@ -21,16 +21,18 @@ PikPak 是一款集云存储、云端离线下载和在线视频播放于一体�
 | 月度会员 | **前 3 个月享 7 折** |
 | 年度会员 | **首次购买享 7 折** |
 
+[![免费注册・查看冬日优惠](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9%E6%B3%A8%E5%86%8C%E3%83%BB%E6%9F%A5%E7%9C%8B%E5%86%AC%E6%97%A5%E4%BC%98%E6%83%A0-%E9%99%90%E6%97%B67%E6%8A%98-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![查看会员价格](https://img.shields.io/badge/%E6%9F%A5%E7%9C%8B%E4%BC%9A%E5%91%98%E4%BB%B7%E6%A0%BC-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
+
+**邀请码:** `87850495`
+
 ### 如何查看并领取优惠？
 
 1. [免费注册 PikPak 账号](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)，也可以通过 [网页版注册](https://mypikpak.com?invitation-code=87850495)。
-2. 登录后进入 [冬日感谢信活动页面](https://mypikpak.com/zh-CN/activity/a-winter-letter-of-thanks)，查看账号可享受的优惠。
+2. [登录 PikPak](https://mypikpak.com?invitation-code=87850495) 后，在 App 或网页版打开「冬日感谢信」活动，查看账号可享受的优惠。
 3. 选择符合条件的月度或年度会员，确认折扣价格及续费条款后完成购买。
 
-[![查看冬日优惠](https://img.shields.io/badge/%E5%86%AC%E6%97%A5%E6%84%9F%E8%B0%A2%E4%BF%A1-%E4%BC%9A%E5%91%987%E6%8A%98-B91C1C?style=for-the-badge)](https://mypikpak.com/zh-CN/activity/a-winter-letter-of-thanks)
-[![查看会员价格](https://img.shields.io/badge/%E6%9F%A5%E7%9C%8B%E4%BC%9A%E5%91%98%E4%BB%B7%E6%A0%BC-%E7%AB%8B%E5%8D%B3%E6%9F%A5%E7%9C%8B-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
-
-*具体优惠资格、价格、支付方式及适用地区，以账号活动页面和实际结算页面显示为准。购买前请确认续费价格。[官方活动公告](https://pikpakdrive.com/zh-CN/blog/a-winter-letter-of-thanks-2026)。*
+*具体优惠资格、价格、支付方式及适用地区，以账号活动页面和实际结算页面显示为准。购买前请确认续费价格。*
 <!-- WINTER_CAMPAIGN_END -->
 
 ## PikPak 是什么？有哪些功能？

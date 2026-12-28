@@ -19,11 +19,14 @@ PikPak คือบริการจัดเก็บไฟล์บนคล�
 | สมาชิกรายเดือน | **ลด 30% ใน 3 เดือนแรก** |
 | สมาชิกรายปี | **ลด 30% สำหรับการซื้อครั้งแรก** |
 
-1. [สมัครบัญชีฟรี](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) หรือ [สมัครผ่านเว็บไซต์](https://mypikpak.com?invitation-code=87850495)
-2. เข้าสู่ระบบ PikPak แล้วเปิดหน้ากิจกรรม A Winter Letter of Thanks เพื่อตรวจสอบข้อเสนอของบัญชี
-3. เลือกแพ็กเกจรายเดือนหรือรายปี ตรวจสอบราคาหลังหักส่วนลด ราคาต่ออายุ และเงื่อนไขก่อนชำระเงิน
+[![สมัครฟรีเพื่อดูข้อเสนอ](https://img.shields.io/badge/%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B8%9F%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%94%E0%B8%B9%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B8%AD-%E0%B8%A5%E0%B8%94%2030%25-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![ดูราคาสมาชิก](https://img.shields.io/badge/%E0%B8%94%E0%B8%B9%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%81-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[ดูแพ็กเกจและราคาสมาชิก](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [ประกาศกิจกรรมอย่างเป็นทางการ](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**รหัสเชิญ:** `87850495`
+
+1. [สมัครบัญชีฟรี](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) หรือ [สมัครผ่านเว็บไซต์](https://mypikpak.com?invitation-code=87850495)
+2. [เข้าสู่ระบบ PikPak](https://mypikpak.com?invitation-code=87850495) แล้วเปิดหน้ากิจกรรม A Winter Letter of Thanks เพื่อตรวจสอบข้อเสนอของบัญชี
+3. เลือกแพ็กเกจรายเดือนหรือรายปี ตรวจสอบราคาหลังหักส่วนลด ราคาต่ออายุ และเงื่อนไขก่อนชำระเงิน
 
 สิทธิ์รับส่วนลดขึ้นอยู่กับบัญชี ประเทศหรือภูมิภาค และวิธีชำระเงิน โปรดยึดข้อมูลในหน้ากิจกรรมและหน้าชำระเงินเป็นหลัก
 <!-- WINTER_CAMPAIGN_END -->

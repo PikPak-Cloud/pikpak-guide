@@ -19,11 +19,14 @@ PikPak menggabungkan penyimpanan cloud pribadi, download melalui server cloud, s
 | Premium bulanan | **Diskon 30% untuk 3 bulan pertama** |
 | Premium tahunan | **Diskon 30% untuk pembelian tahunan pertama** |
 
-1. [Daftar akun gratis](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) atau [daftar melalui web](https://mypikpak.com?invitation-code=87850495).
-2. Masuk ke PikPak, buka halaman program A Winter Letter of Thanks, lalu periksa penawaran yang tersedia untuk akun Anda.
-3. Pilih paket bulanan atau tahunan; periksa harga diskon, harga perpanjangan dan ketentuan sebelum membayar.
+[![Daftar gratis untuk penawaran](https://img.shields.io/badge/Daftar%20gratis%20untuk%20penawaran-Diskon%2030%25-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Lihat harga Premium](https://img.shields.io/badge/Lihat%20harga%20Premium-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[Lihat paket dan harga Premium](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [Pengumuman resmi program](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**Kode undangan:** `87850495`
+
+1. [Daftar akun gratis](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) atau [daftar melalui web](https://mypikpak.com?invitation-code=87850495).
+2. [Masuk ke PikPak](https://mypikpak.com?invitation-code=87850495), buka halaman program A Winter Letter of Thanks, lalu periksa penawaran yang tersedia untuk akun Anda.
+3. Pilih paket bulanan atau tahunan; periksa harga diskon, harga perpanjangan dan ketentuan sebelum membayar.
 
 Penawaran bergantung pada kelayakan akun, wilayah, dan metode pembayaran. Harga serta ketentuan akhir mengikuti tampilan pada halaman pembayaran.
 <!-- WINTER_CAMPAIGN_END -->

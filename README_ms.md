@@ -19,11 +19,14 @@ PikPak menggabungkan storan awan peribadi, muat turun melalui pelayan awan dan p
 | Premium bulanan | **Diskaun 30% untuk 3 bulan pertama** |
 | Premium tahunan | **Diskaun 30% untuk pembelian tahunan pertama** |
 
-1. [Daftar akaun percuma](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) atau [daftar melalui web](https://mypikpak.com?invitation-code=87850495).
-2. Log masuk ke PikPak, buka halaman kempen A Winter Letter of Thanks dan semak tawaran akaun anda.
-3. Pilih pelan bulanan atau tahunan, semak harga diskaun, kadar pembaharuan dan syarat sebelum membayar.
+[![Daftar percuma untuk tawaran](https://img.shields.io/badge/Daftar%20percuma%20untuk%20tawaran-Diskaun%2030%25-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Semak harga Premium](https://img.shields.io/badge/Semak%20harga%20Premium-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[Semak pelan dan harga Premium](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [Pengumuman rasmi kempen](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**Kod jemputan:** `87850495`
+
+1. [Daftar akaun percuma](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) atau [daftar melalui web](https://mypikpak.com?invitation-code=87850495).
+2. [Log masuk ke PikPak](https://mypikpak.com?invitation-code=87850495), buka halaman kempen A Winter Letter of Thanks dan semak tawaran akaun anda.
+3. Pilih pelan bulanan atau tahunan, semak harga diskaun, kadar pembaharuan dan syarat sebelum membayar.
 
 Tawaran tertakluk pada kelayakan akaun, rantau dan kaedah pembayaran. Rujuk harga serta syarat yang dipaparkan semasa pembayaran.
 <!-- WINTER_CAMPAIGN_END -->

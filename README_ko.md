@@ -19,11 +19,14 @@ PikPak은 개인 클라우드 저장 공간, 클라우드 다운로드, 온라�
 | 월간 Premium | **첫 3개월 30% 할인** |
 | 연간 Premium | **첫 구매 30% 할인** |
 
-1. [무료 계정 가입](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) 또는 [웹에서 가입](https://mypikpak.com?invitation-code=87850495)합니다.
-2. PikPak에 로그인하고 겨울 감사 편지 이벤트 페이지에서 계정에 제공되는 혜택을 확인합니다.
-3. 월간 또는 연간 요금제를 선택하고 할인 가격, 갱신 요금 및 약관을 확인한 뒤 결제합니다.
+[![무료 가입 · 겨울 혜택 확인](https://img.shields.io/badge/%EB%AC%B4%EB%A3%8C%20%EA%B0%80%EC%9E%85%20%C2%B7%20%EA%B2%A8%EC%9A%B8%20%ED%98%9C%ED%83%9D%20%ED%99%95%EC%9D%B8-30%25%20%ED%95%A0%EC%9D%B8-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Premium 요금 확인](https://img.shields.io/badge/Premium%20%EC%9A%94%EA%B8%88%20%ED%99%95%EC%9D%B8-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[Premium 요금제 확인](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [공식 이벤트 안내](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**초대 코드:** `87850495`
+
+1. [무료 계정 가입](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) 또는 [웹에서 가입](https://mypikpak.com?invitation-code=87850495)합니다.
+2. [PikPak에 로그인](https://mypikpak.com?invitation-code=87850495)하고 겨울 감사 편지 이벤트 페이지에서 계정에 제공되는 혜택을 확인합니다.
+3. 월간 또는 연간 요금제를 선택하고 할인 가격, 갱신 요금 및 약관을 확인한 뒤 결제합니다.
 
 혜택은 계정 자격, 지역, 결제 방식에 따라 달라질 수 있으며 최종 결제 화면이 기준입니다.
 <!-- WINTER_CAMPAIGN_END -->

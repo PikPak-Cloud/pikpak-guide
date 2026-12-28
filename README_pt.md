@@ -19,11 +19,14 @@ O PikPak reúne armazenamento privado em nuvem, downloads processados em servido
 | Premium mensal | **30% de desconto nos primeiros 3 meses** |
 | Premium anual | **30% de desconto na primeira compra anual** |
 
-1. [Crie uma conta gratuita](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) ou [cadastre-se pela web](https://mypikpak.com?invitation-code=87850495).
-2. Entre no PikPak, abra a página do evento A Winter Letter of Thanks e confira as ofertas da sua conta.
-3. Escolha o plano mensal ou anual e confira o preço com desconto, o valor da renovação e os termos antes de pagar.
+[![Cadastre-se grátis para ver ofertas](https://img.shields.io/badge/Cadastre--se%20gr%C3%A1tis%20para%20ver%20ofertas-30%25%20de%20desconto-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![Confira preços Premium](https://img.shields.io/badge/Confira%20pre%C3%A7os%20Premium-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[Ver planos e preços do Premium](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [Comunicado oficial da campanha](https://pikpak.me/en-US/blog/a-winter-letter-of-thanks-2026)
+**Código de convite:** `87850495`
+
+1. [Crie uma conta gratuita](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) ou [cadastre-se pela web](https://mypikpak.com?invitation-code=87850495).
+2. [Entre no PikPak](https://mypikpak.com?invitation-code=87850495), abra a página do evento A Winter Letter of Thanks e confira as ofertas da sua conta.
+3. Escolha o plano mensal ou anual e confira o preço com desconto, o valor da renovação e os termos antes de pagar.
 
 A oferta depende da elegibilidade da conta, região e método de pagamento. Confira os valores e as condições exibidos na conta e na finalização da compra.
 <!-- WINTER_CAMPAIGN_END -->

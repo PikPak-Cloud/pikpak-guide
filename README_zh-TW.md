@@ -19,11 +19,14 @@ PikPak 結合私人雲端儲存、雲端離線下載與線上影片播放。免�
 | 月繳會員 | **前 3 個月享 7 折** |
 | 年繳會員 | **首次購買享 7 折** |
 
-1. [註冊免費帳號](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) 或使用 [網頁版](https://mypikpak.com?invitation-code=87850495)。
-2. 登入 PikPak，開啟「一封冬日感謝信」活動頁面，查看帳號適用的優惠。
-3. 選擇月繳或年繳方案，確認折扣、續訂價格與條款後再付款。
+[![免費註冊・查看冬日優惠](https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E8%A8%BB%E5%86%8A%E3%83%BB%E6%9F%A5%E7%9C%8B%E5%86%AC%E6%97%A5%E5%84%AA%E6%83%A0-%E9%99%90%E6%99%827%E6%8A%98-B91C1C?style=for-the-badge)](https://mypikpak.com/drive/activity/invited?invitation-code=87850495)
+[![查看會員價格](https://img.shields.io/badge/%E6%9F%A5%E7%9C%8B%E6%9C%83%E5%93%A1%E5%83%B9%E6%A0%BC-10TB-2563EB?style=for-the-badge)](https://mypikpak.com/drive/payment?invitation-code=87850495)
 
-**[查看會員方案與價格](https://mypikpak.com/drive/payment?invitation-code=87850495)** · [官方活動公告](https://pikpak.me/zh-TW/blog/a-winter-letter-of-thanks-2026)
+**邀請碼:** `87850495`
+
+1. [註冊免費帳號](https://mypikpak.com/drive/activity/invited?invitation-code=87850495) 或使用 [網頁版](https://mypikpak.com?invitation-code=87850495)。
+2. [登入 PikPak](https://mypikpak.com?invitation-code=87850495)，開啟「一封冬日感謝信」活動頁面，查看帳號適用的優惠。
+3. 選擇月繳或年繳方案，確認折扣、續訂價格與條款後再付款。
 
 優惠依帳號資格、地區、付款方式及結帳頁面而異，並非所有用戶都適用。
 <!-- WINTER_CAMPAIGN_END -->
